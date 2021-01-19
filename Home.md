@@ -1,0 +1,3 @@
+# cuadro sinóptico sobre Windows
+
+
